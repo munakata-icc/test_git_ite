@@ -2,3 +2,4 @@ test file
 first create
 add 2026/05/01
 git status の確認
+複数ファイル編集
